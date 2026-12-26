@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LIVE Gift Demo</title>
+<style>
+body {
+  background: #171020;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 20px;
+}
+h1 { color: #ff4da6; }
+.notice {
+  color: #ffd166;
+  border: 1px solid #ffd166;
+  padding: 10px;
+  border-radius: 10px;
+}
+.gift {
+  font-size: 75px;
+  margin: 25px;
+  animation: pop 0.5s ease;
+}
+button {
+  padding: 13px;
+  margin: 7px;
+  border: 0;
+  border-radius: 12px;
+  font-size: 17px;
+  background: #ff4da6;
+  color: white;
+}
+@keyframes pop {
+  0% {transform:scale(0);}
+  100% {transform:scale(1);}
+}
+</style>
+</head>
+<body>
+
+<h1>🎥 LIVE GIFT DEMO</h1>
+
+<div class="notice">
+DEMO ONLY — NOT REAL TIKTOK GIFTS
+</div>
+
+<div id="gift" class="gift">🎁</div>
+<h2 id="name">Welcome!</h2>
+
+<button onclick="showGift('🌹','Rose')">🌹 Rose</button>
+<button onclick="showGift('🦁','Lion')">🦁 Lion</button>
+<button onclick="showGift('🎁','Gift Box')">🎁 Gift</button>
+
+<script>
+function showGift(icon, name) {
+  document.getElementById("gift").innerText = icon;
+  document.getElementById("name").innerText =
+    name + " — DEMO";
+  document.getElementById("gift").style.animation = "none";
+  void document.getElementById("gift").offsetWidth;
+  document.getElementById("gift").style.animation =
+    "pop 0.5s ease";
+}
+</script>
+
+</body>
+</html>
